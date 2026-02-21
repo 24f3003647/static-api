@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "email": "24f3003647@ds.study.iitm.ac.in",
+    "version": "c0724c27"
+  },
+  "products": [
+    {"id": "prod-c0724c27-001", "name": "Standard Item 1", "category": "sports", "price": 342.6, "stock": 98, "rating": 3.2},
+    {"id": "prod-c0724c27-002", "name": "Basic Item 2", "category": "books", "price": 451.34, "stock": 3, "rating": 3.7},
+    {"id": "prod-c0724c27-003", "name": "Pro Item 3", "category": "home", "price": 479.77, "stock": 18, "rating": 3.8},
+    {"id": "prod-c0724c27-004", "name": "Basic Item 4", "category": "clothing", "price": 156.62, "stock": 180, "rating": 3},
+    {"id": "prod-c0724c27-005", "name": "Basic Item 5", "category": "electronics", "price": 26.45, "stock": 11, "rating": 4.5},
+    {"id": "prod-c0724c27-006", "name": "Basic Item 6", "category": "clothing", "price": 328.86, "stock": 193, "rating": 2.7},
+    {"id": "prod-c0724c27-007", "name": "Basic Item 7", "category": "clothing", "price": 137.48, "stock": 61, "rating": 3.5},
+    {"id": "prod-c0724c27-008", "name": "Premium Item 8", "category": "clothing", "price": 134.78, "stock": 23, "rating": 3.5},
+    {"id": "prod-c0724c27-009", "name": "Premium Item 9", "category": "home", "price": 301.03, "stock": 165, "rating": 3.1},
+    {"id": "prod-c0724c27-010", "name": "Standard Item 10", "category": "clothing", "price": 427.24, "stock": 112, "rating": 3.1},
+    {"id": "prod-c0724c27-011", "name": "Premium Item 11", "category": "home", "price": 88.75, "stock": 175, "rating": 2},
+    {"id": "prod-c0724c27-012", "name": "Pro Item 12", "category": "home", "price": 444.17, "stock": 158, "rating": 1.6},
+    {"id": "prod-c0724c27-013", "name": "Basic Item 13", "category": "clothing", "price": 119.02, "stock": 31, "rating": 4.3},
+    {"id": "prod-c0724c27-014", "name": "Standard Item 14", "category": "clothing", "price": 263.15, "stock": 68, "rating": 3.2},
+    {"id": "prod-c0724c27-015", "name": "Elite Item 15", "category": "electronics", "price": 229.05, "stock": 79, "rating": 2.5}
+  ],
+  "aggregations": {
+    "books": {
+      "count": 1,
+      "inventoryValue": 1354.02
+    }
+  }
+}

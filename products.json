@@ -21,9 +21,25 @@
     {"id": "prod-c0724c27-015", "name": "Elite Item 15", "category": "electronics", "price": 229.05, "stock": 79, "rating": 2.5}
   ],
   "aggregations": {
+    "sports": {
+      "count": 1,
+      "inventoryValue": 33574.8
+    },
     "books": {
       "count": 1,
       "inventoryValue": 1354.02
+    },
+    "home": {
+      "count": 4,
+      "inventoryValue": 144015.92
+    },
+    "clothing": {
+      "count": 7,
+      "inventoryValue": 172582.5
+    },
+    "electronics": {
+      "count": 2,
+      "inventoryValue": 18385.9
     }
   }
 }
